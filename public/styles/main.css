@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;600&display=swap');
+
+body {
+    font-family: 'Quicksand', sans-serif;
+    background: linear-gradient(135deg, #ffecd2 0%, #fcb69f 100%);
+    color: #333;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; remove this to allow natural vertical flow */
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px; /* optional, gives space when card is tall */
+    box-sizing: border-box;
+  }
+  
+  .container {
+    background: rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    max-height: 90vh; /* keeps it from exceeding viewport */
+    overflow-y: auto; /* adds scroll if content is too tall */
+  }
+
+  h1 {
+    margin-top: 0 !important;
+  }
+  
+  img {
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+  }
+  
+  ul {
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    text-align: left;
+    display: inline-block;
+    color: #333;
+    line-height: 1.6;
+    margin: 0 !important;
+  }  
+  
+  .btn {
+    display: inline-block;
+    background-color: #ff7b54;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: 20px;
+    transition: all 0.3s;
+  }
+  
+  .btn:hover {
+    background-color: #ff5722;
+    transform: scale(1.05);
+  }
+  

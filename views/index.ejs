@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cocktail Randomizer 🍸</title>
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body>
+  <div class="container">
+    <h1><%= drink.strDrink %></h1>
+    <img src="<%= drink.strDrinkThumb %>" alt="<%= drink.strDrink %>" />
+    <h2>Ingredients</h2>
+    <ul>
+      <% for(let i = 1; i <= 15; i++) { 
+           if (drink[`strIngredient${i}`]) { %>
+        <li><%= drink[`strIngredient${i}`] %> - <%= drink[`strMeasure${i}`] || '' %></li>
+      <% } } %>
+    </ul>
+    <h2>Instructions</h2>
+    <p><%= drink.strInstructions %></p>
+
+    <a href="/" class="btn">Get Another Drink 🍹</a>
+  </div>
+</body>
+</html>

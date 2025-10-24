@@ -1,0 +1,19 @@
+# Mac system files
+.DS_Store
+
+# Node modules (if you use Node.js)
+node_modules/
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# Build outputs
+dist/
+build/
+
+# Environment files
+.env
