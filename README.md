@@ -1,12 +1,12 @@
-# Cocktail Randomizer 🍹
+# Cocktail Randomizer
 
 A simple project to get random cocktail recipes instantly. Perfect for fun or experimenting with drinks at home!
 
 ## Features
-- 🥂 Get a random cocktail with ingredients and instructions
-- 🎨 Clean and responsive design
-- 🍸 Built with Node.js and EJS
-- 🌐 Uses a public API (no API key needed)
+- Get a random cocktail with ingredients and instructions
+- Clean and responsive design
+- Built with Node.js and EJS
+- Uses a public API (no API key needed)
 
 ## How to Run
 
